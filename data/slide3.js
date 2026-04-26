@@ -1,0 +1,3 @@
+(function(){var loadHandler=window['sl_{5E999FB0-9996-4152-8B37-D793C01F2FCB}'];loadHandler&&loadHandler(2, '<div id="spr0_1c8ccc3f"><div id="spr1_1c8ccc3f" class="kern slide"><img id="img1_1c8ccc3f" src="data/img24.png" width="960px" height="540px" alt="" style="left:0px;top:0px;"/><div id="spr3_1c8ccc3f" style="left:-145.484px;top:13.492px;"><img id="img0_1c8ccc3f" src="data/img10.png" width="129" height="130" alt="A round pink label with white text and a black background\
+\
+Description automatically generated" style="left:2.78px;top:1.78px;"/></div></div><div id="spr2_1c8ccc3f" class="kern slide"><div id="vd0_1c8ccc3f" style="left:-0px;"></div></div></div>', '{"s":[]}');})();
